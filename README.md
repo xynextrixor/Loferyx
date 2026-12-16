@@ -50,5 +50,6 @@ Loferyx is built using:
 [Visit Loferyx](https://loferyx.onrender.com)
 
 *Built with passion for pure, efficient coding.*
+new update will be come this the dome next days 
 
 </div>
